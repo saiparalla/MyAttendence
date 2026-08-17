@@ -1,0 +1,9 @@
+node_modules
+.output
+dist
+.git
+.gitignore
+.vscode
+.idea
+npm-debug.log
+*.log
